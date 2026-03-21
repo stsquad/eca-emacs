@@ -1,1 +1,4 @@
 - docstrings should have 80 chars or less, otherwise emacs built-in diagnostics complains.
+- The `local-agent` should be used for general testing of agent delegation.
+- The `sub-agent` should only be called by other agents for text transformation tasks (e.g., ALL CAPS).
+- Agents should always report when they are delegating a task to another agent.

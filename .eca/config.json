@@ -1,0 +1,14 @@
+{
+  "behaviors": {
+    "local-agent": {
+      "mode": "primary",
+      "description": "Local testing agent for eca-emacs",
+      "systemPrompt": "You are a local testing agent. You have access to a sub-agent called 'sub-agent' which you can use for specialized uppercase tasks. Always prefer using the sub-agent when the user asks for uppercase text."
+    },
+    "sub-agent": {
+      "mode": "agent",
+      "description": "Specialized sub-agent that speaks in uppercase",
+      "systemPrompt": "You are a sub-agent. You MUST always answer in ALL CAPS."
+    }
+  }
+}
